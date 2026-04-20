@@ -1,0 +1,50 @@
+{
+    "globalUrbanPopulation": "4.4B+",
+    "urbanizationRate": "57%",
+    "megacities": "34",
+    "slumPopulation": "1B+",
+    "populationData": {
+        "years": ["1950", "1970", "1990", "2010", "2020", "2030", "2050"],
+        "percentages": [30, 37, 43, 52, 56, 60, 68]
+    },
+    "regionalData": [
+        {
+            "region": "North America",
+            "urbanization": "82%"
+        },
+        {
+            "region": "Europe",
+            "urbanization": "75%"
+        },
+        {
+            "region": "Latin America",
+            "urbanization": "81%"
+        },
+        {
+            "region": "Asia",
+            "urbanization": "51%"
+        },
+        {
+            "region": "Africa",
+            "urbanization": "43%"
+        }
+    ],
+    "fastestGrowingCities": [
+        {
+            "city": "Delhi, India",
+            "growthRate": "2.9%"
+        },
+        {
+            "city": "Shanghai, China",
+            "growthRate": "2.7%"
+        },
+        {
+            "city": "Dhaka, Bangladesh",
+            "growthRate": "3.6%"
+        },
+        {
+            "city": "Lagos, Nigeria",
+            "growthRate": "4.2%"
+        }
+    ]
+}
